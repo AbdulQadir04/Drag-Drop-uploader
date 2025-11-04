@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drag and Drop File Uploader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🌗 Theme Toggle -->
+  <button id="themeToggle">🌙</button>
+
+  <h1>📂 Drag and Drop File Uploader</h1>
+
+  <!-- Drop Area -->
+  <div class="drop-area" id="dropArea">
+    <input type="file" id="fileInput" accept="image/*" />
+    <p>Drag & Drop your image here<br>or <strong>Click to Upload</strong></p>
+  </div>
+
+  <!-- Preview Section -->
+  <div class="preview" id="preview">
+    <img id="previewImage" src="" alt="Image Preview" />
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Error Message -->
+  <p class="error" id="errorMsg"></p>
+
+  <!-- Clear Button -->
+  <button id="clearBtn">🗑️ Clear All Uploads</button>
+
+  <!-- Stored Gallery -->
+  <div class="gallery" id="gallery"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
