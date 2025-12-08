@@ -1,0 +1,150 @@
+/* 🎨 Theme Variables */
+:root {
+  --bg-color: #121212;
+  --text-color: #fff;
+  --accent-color: #00e0ff;
+  --error-color: #ff4c4c;
+}
+
+.light-theme {
+  --bg-color: #f7f7f7;
+  --text-color: #000000;
+  --accent-color: #0077ff;
+  --error-color: #d9534f;
+}
+
+/* 🌍 General Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1 {
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* 🌗 Theme Toggle Button */
+#themeToggle {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: var(--accent-color);
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+#themeToggle:hover {
+  opacity: 0.85;
+}
+
+/* 📦 Drop Area Styling */
+.drop-area {
+  width: 380px;
+  height: 220px;
+  border: 2px dashed var(--accent-color);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  transition: background 0.3s, border-color 0.3s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.drop-area.dragover {
+  background: rgba(0, 224, 255, 0.1);
+  border-color: var(--accent-color);
+}
+
+.drop-area input {
+  display: none;
+}
+
+.drop-area p {
+  color: #ccc;
+  font-size: 16px;
+}
+
+/* 🖼️ Preview Section */
+.preview {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.preview img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--accent-color);
+}
+
+/* 📊 Progress Bar */
+.progress-bar {
+  width: 0%;
+  height: 10px;
+  background: var(--accent-color);
+  border-radius: 5px;
+  margin-top: 10px;
+  transition: width 0.3s ease;
+}
+
+/* ⚠️ Error Message */
+.error {
+  color: var(--error-color);
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* 🖼️ Gallery of Stored Images */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid var(--accent-color);
+  box-shadow: 0 0 8px var(--accent-color);
+}
+
+/* 🗑️ Clear Button */
+#clearBtn {
+  background-color: var(--error-color);
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+#clearBtn:hover {
+  opacity: 0.9;
+}
